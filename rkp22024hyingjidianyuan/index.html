@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rkp22024h应急电源_消防应急照明电源_智能疏散指示电源</title>
+<meta name="description" content="rkp22024h应急电源专注消防应急照明与智能疏散指示供电，提供集中电源、消防应急灯具、系统联动与运维服务，适配商业楼宇、交通枢纽与工业厂房。">
+<meta name="keywords" content="rkp22024h应急电源,消防应急照明,集中电源,智能疏散指示系统">
+<link rel="canonical" href="https://www.rkp22024h-power.com/">
+<meta property="og:title" content="rkp22024h应急电源_消防应急照明电源_智能疏散指示电源">
+<meta property="og:description" content="rkp22024h应急电源提供消防应急照明与智能疏散指示系统方案，含产品选型、安装调试与年度巡检运维。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5e6e;
+  --brand-dark:#0a4350;
+  --brand-light:#e6f4f6;
+  --accent:#e08e2b;
+  --accent-soft:#fdf3e4;
+  --ink:#1c2b31;
+  --ink-soft:#4a5f66;
+  --line:#d8e4e7;
+  --bg:#f7fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,94,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- 顶部信息条 ---------- */
+.topbar{
+  background:var(--brand-dark);color:#d8eef2;font-size:.82rem;
+  display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;justify-content:space-between;
+  padding:.5rem 4vw;
+}
+.topbar span{display:inline-flex;align-items:center;gap:.4rem}
+.topbar b{color:#ffd9a3;font-weight:600}
+
+/* ---------- 导航 ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.65rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;
+  color:var(--brand-dark);letter-spacing:.3px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#1f8ba0);color:#fff;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(15,94,110,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .85rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);
+  transition:.25s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% 10%, rgba(224,142,43,.16), transparent 65%),
+    linear-gradient(160deg,#0f5e6e 0%,#0a4350 55%,#083440 100%);
+  color:#eaf6f8;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;bottom:-120px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,142,43,.20),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffc973}
+.hero-lead{color:#c8e3e9;font-size:1rem;max-width:52ch}
+.pill{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);padding:.34rem .85rem;border-radius:999px;
+  font-size:.82rem;color:#eaf6f8;margin-bottom:1rem;
+}
+.pill i{width:8px;height:8px;border-radius:50%;background:#5fe0a8;display:inline-block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:var(--accent);color:#3a2200;box-shadow:0 8px 22px rgba(224,142,43,.35)}
+.btn-primary:hover{background:#f0a447;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf6f8;border-color:rgba(255,255,255,.30)}
+.btn-ghost:hover{background:rgba(255,255,255,.20)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:clamp(1.8rem,4vw,2.8rem);
+  position:relative;z-index:2;
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:.9rem 1rem;
+}
+.stat strong{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:#ffc973;line-height:1.2}
+.stat span{font-size:.82rem;color:#bcdce3}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-light);padding:.25rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft)}
+.alt{background:var(--white)}
+
+/* ---------- 产品卡片 ---------- */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:.28s ease;box-shadow:0 2px 8px rgba(15,94,110,.04);
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d9e0}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;
+  font-size:1.1rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card .tag{
+  display:inline-block;font-size:.76rem;color:var(--brand);background:var(--brand-light);
+  padding:.18rem .6rem;border-radius:6px;margin-top:.6rem;align-self:flex-start;
+}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.filter-bar input{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;font-family:inherit;background:var(--white);color:var(--ink);
+}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.22s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem}
+.empty{color:var(--ink-soft);font-size:.92rem;padding:1.2rem;background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- 方案图文 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+
+/* ---------- 时间线 ---------- */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);margin-left:.5rem}
+.timeline li{padding:0 0 1.4rem 1.5rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:var(--white);border:3px solid var(--brand);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.05em}
+.timeline strong{display:block;margin:.15rem 0 .2rem}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.97rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{color:var(--brand);transition:transform .25s ease;font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;font-size:.92rem;color:var(--ink-soft);
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* ---------- 互动条 ---------- */
+.interact{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1.05rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);cursor:pointer;
+  font-size:.88rem;font-family:inherit;transition:.22s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5200}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* ---------- 联系方式 ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.contact-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.contact-box dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.55rem 1rem;font-size:.93rem}
+.contact-box dt{color:var(--brand);font-weight:600}
+.contact-box dd{margin:0;color:var(--ink-soft)}
+form.quick{display:grid;gap:.7rem}
+form.quick input,form.quick textarea{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:var(--bg);color:var(--ink);
+}
+form.quick textarea{min-height:96px;resize:vertical}
+form.quick .note{font-size:.8rem;color:var(--ink-soft)}
+
+/* ---------- 页脚 ---------- */
+footer.site-footer{background:#083440;color:#b9d6dd;padding:clamp(2rem,5vw,3rem) 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+footer a:hover{color:#ffc973}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb4bd;
+}
+
+/* ---------- 回到顶部 / Toast ---------- */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,94,110,.35);opacity:0;pointer-events:none;transition:.3s ease;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s ease;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 媒体查询 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:var(--white);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 12px 24px rgba(15,94,110,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .5rem;border-bottom:1px solid var(--line);border-radius:0}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .split,.contact-grid{grid-template-columns:1fr}
+  .topbar{font-size:.76rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"rkp22024h应急电源",
+  "url":"https://www.rkp22024h-power.com/",
+  "description":"rkp22024h应急电源提供消防应急照明集中电源、智能疏散指示系统及年度运维服务。",
+  "areaServed":"CN",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-860-2202",
+    "contactType":"售前与售后技术支持",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"rkp22024h应急电源",
+  "url":"https://www.rkp22024h-power.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.rkp22024h-power.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>🔧 消防应急供电一体化服务商</span>
+  <span>技术热线：<b>400-860-2202</b></span>
+  <span>巡检预约：<b>全年无休响应</b></span>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="mark">R</span>
+      <span>rkp22024h应急电源</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products" class="active">产品中心</a></li>
+        <li><a href="#solution">系统方案</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与选型</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i></i>2026 年第四季度 系统固件已升级至 V4.8</span>
+        <h1>rkp22024h应急电源：让每一盏<em>应急灯</em>都可靠点亮</h1>
+        <p class="hero-lead">rkp22024h应急电源面向消防应急照明与智能疏散指示场景，提供集中电源、分配电箱、应急灯具与监控主机的成套方案，覆盖方案设计、安装调试、联动验收与年度巡检，让建筑在断电瞬间仍保有一条清晰可见的安全通道。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">获取选型建议</a>
+          <a class="btn btn-ghost" href="#products">浏览产品系列</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=70" alt="rkp22024h应急电源在现代化楼宇配电间的集中供电设备与应急照明灯具">
+      </figure>
+    </div>
+    <div class="wrap hero-stats">
+      <div class="stat"><strong>≥90min</strong><span>标准应急持续供电时长</span></div>
+      <div class="stat"><strong>≤3s</strong><span>市电中断切换响应</span></div>
+      <div class="stat"><strong>1.2k+</strong><span>累计交付项目场景</span></div>
+      <div class="stat"><strong>24h</strong><span>技术答疑响应机制</span></div>
+    </div>
+  </section>
+
+  <!-- 产品 -->
+  <section id="products" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">产品中心</span>
+        <h2>rkp22024h应急电源完整的供电与指示体系</h2>
+        <p>从集中电源到末端灯具，rkp22024h应急电源按楼层容量与疏散路径配置设备，兼顾日常照明、断电应急与远程监控三类需求。可按关键词、楼层或场景快速筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="productSearch" placeholder="搜索产品：集中电源 / 灯具 / 监控主机…" aria-label="搜索产品">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="power">集中电源</button>
+        <button class="chip" data-filter="lamp">应急灯具</button>
+        <button class="chip" data-filter="host">监控主机</button>
+      </div>
+      <p class="result-hint" id="resultHint">当前显示 5 款产品</p>
+
+      <div class="grid-cards" id="productGrid">
+        <article class="card" data-cat="power" data-key="集中电源 分配电箱 22024h">
+          <div class="icon">P1</div>
+          <h3>集中电源型主机</h3>
+          <p>单机覆盖 2～8 个回路，输出稳定的直流应急母线，支持市电故障自动切换与电池组健康度自检，适合中高层建筑分层部署。</p>
+          <span class="tag">集中电源</span>
+        </article>
+        <article class="card" data-cat="power" data-key="分配电箱 应急电源 箱体">
+          <div class="icon">P2</div>
+          <h3>楼层分配电箱</h3>
+          <p>模块化导轨设计，可按楼层扩容回路数量；箱内集成过载与短路保护，检修时支持单回路隔离，不影响其他楼层疏散照明。</p>
+          <span class="tag">集中电源</span>
+        </article>
+        <article class="card" data-cat="lamp" data-key="应急灯 疏散指示灯 灯具">
+          <div class="icon">L1</div>
+          <h3>应急照明灯具</h3>
+          <p>壁挂与吸顶两种安装形式，光通量在应急状态下自动提升，罩面均匀出光，适用于走廊、楼梯间与地下车库通道。</p>
+          <span class="tag">应急灯具</span>
+        </article>
+        <article class="card" data-cat="lamp" data-key="疏散指示 方向标志 地埋灯">
+          <div class="icon">L2</div>
+          <h3>智能疏散指示</h3>
+          <p>方向标志可按疏散策略动态调整，配合地埋式与悬挂式灯具形成连续标识带，在烟尘环境下保持可辨识的方向指引。</p>
+          <span class="tag">应急灯具</span>
+        </article>
+        <article class="card" data-cat="host" data-key="监控主机 联动 管理平台">
+          <div class="icon">H1</div>
+          <h3>应急监控主机</h3>
+          <p>图形化界面呈现设备在线状态与故障点位，支持与消防报警系统联动，故障信息可分权限推送至值守人员。</p>
+          <span class="tag">监控主机</span>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的 rkp22024h应急电源产品，请更换关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 系统方案 -->
+  <section id="solution">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">系统方案</span>
+        <h2>按建筑形态组织的应急电源方案</h2>
+        <p>不同建筑的疏散路径与运维节奏差异明显。rkp22024h应急电源以“分区供电、集中监控、分级应急”为原则，把设备选型与后期维护成本一并纳入考虑。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:clamp(2rem,5vw,3rem)">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="高层商业建筑中的rkp22024h应急电源集中配电与走廊应急照明部署">
+        </figure>
+        <div>
+          <h3>商业楼宇与综合体</h3>
+          <p>综合体楼层多、业态杂，疏散路径长。方案以低压配电间为节点布置集中电源，按防火分区划分回路，监控主机统一采集各层灯具与电源状态，减少值守人员的跨层排查时间。</p>
+          <ul class="checklist">
+            <li>按防火分区独立供电，单区故障不扩散</li>
+            <li>公共区与商铺通道应急照度分别核定</li>
+            <li>监控主机与消防报警主机信号对接</li>
+            <li>支持夜间巡检模式，不影响正常营业</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split" style="direction:rtl">
+        <figure style="direction:ltr">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=70" alt="工业厂房内rkp22024h应急电源为疏散通道与设备区提供应急照明供电">
+        </figure>
+        <div style="direction:ltr">
+          <h3>工业厂房与交通枢纽</h3>
+          <p>厂房与车站环境负载复杂，电源设备需耐受粉尘、震动与温差。rkp22024h应急电源在柜体结构与蓄电池管理上做了针对性处理，配合长距离母线敷设方案，保障大空间内的持续照明。</p>
+          <ul class="checklist">
+            <li>柜体防尘结构与可选防护等级</li>
+            <li>长距离线路压降补偿，末端亮度稳定</li>
+            <li>电池组按环境温度分区管理</li>
+            <li>大空间疏散指示采用悬挂式连续指引</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">资讯动态</span>
+        <h2>rkp22024h应急电源近期项目与行业观察</h2>
+        <p>记录一线调试经验、选型争议与运维数据，让应急电源的决策不止停留在参数表上。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026-12-18</time>
+          <strong>某滨江写字楼完成四季度应急照明改造</strong>
+          <p>项目将原有分散式应急灯具替换为集中电源供电，监控主机上线后，值守端可一次查看 18 层设备状态，夜间故障排查由逐层走查改为界面定位。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-05">2026-12-05</time>
+          <strong>电池组冬季保养提示：温度与容量同样重要</strong>
+          <p>低温环境下蓄电池可用容量下降明显。建议对未供暖区域内的电源柜加装温控措施，并把季度放电荷载试验安排在白天常温时段进行。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-21">2026-11-21</time>
+          <strong>智能疏散指示的动态策略在大型场馆落地</strong>
+          <p>在高峰人流场景中，方向标志会依据预设疏散策略调整指引方向，配合声光提示，减少通道交汇处的拥堵风险。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-02">2026-11-02</time>
+          <strong>应急电源验收常见问题盘点</strong>
+          <p>现场验收最容易被忽略的是末端照度实测与回路标识一致性。建议在调试阶段就完成回路编号与图纸核对，避免验收当日返工。</p>
+        </li>
+      </ol>
+
+      <div class="interact">
+        <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="mini-btn" id="shareBtn">📤 分享</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于 rkp22024h应急电源的选型与运维答疑</h2>
+        <p>点击问题展开答案。以下内容依据一线技术人员的常见咨询整理，供方案初期快速判断参考。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">集中电源与自带蓄电池灯具，应该如何选择？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>楼层多、灯具数量大的项目更适合集中电源，把电池管理、检测与维护集中到少数节点；灯具数量少、改造范围零散的空间，可采用自带蓄电池形式降低改造难度。两种方式也可在同一项目中分区混用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">应急持续供电时间按多少设计比较稳妥？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>常规项目按不少于 90 分钟核定，人员密集、疏散距离长的场所可适当提高配置。设计时应把电池衰减与末端线路压降一并计入，避免投运初期达标、后期余量不足。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">云平台监控的数据，是实时上传的吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>主机与监控云平台保持连接时，设备状态与故障事件会按事件触发方式上报；网络中断期间数据在本地缓存，恢复后补传，确保故障记录不丢失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老旧建筑改造，需要更换全部应急灯具吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不必全部更换。可先对现有灯具做照度与回路检测，保留状况良好的灯具并纳入新系统管理，仅替换光衰严重或无法接入监控的末端设备，改造周期与成本更可控。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">年度巡检主要检查哪些内容？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>包括电池组容量与充放电状态、回路绝缘与连接可靠性、监控主机告警记录、应急转换功能以及末端灯具亮度抽测。巡检后出具记录，便于后续对比设备状态变化趋势。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">联系与选型</span>
+        <h2>提交项目信息，获取 rkp22024h应急电源配置建议</h2>
+        <p>告诉我们建筑类型、楼层数量与现有应急灯具大致规模，技术人员会给出供电分区、设备容量与灯具数量的初步建议。</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>服务信息</h3>
+          <dl>
+            <dt>技术热线</dt><dd>400-860-2202</dd>
+            <dt>售前咨询</dt><dd>工作日 08:30—18:00</dd>
+            <dt>应急支持</dt><dd>全年响应，故障上报后 2 小时内反馈处理方案</dd>
+            <dt>服务范围</dt><dd>方案设计、供货、安装指导、调试与年度巡检</dd>
+            <dt>当前版本</dt><dd>系统固件 V4.8（2026-12 发布）</dd>
+          </dl>
+        </div>
+        <div class="contact-box">
+          <h3>快速留言</h3>
+          <form class="quick" id="quickForm">
+            <input type="text" name="name" placeholder="您的称呼" required>
+            <input type="tel" name="phone" placeholder="联系电话" required>
+            <textarea name="detail" placeholder="项目情况，例如：18 层办公楼，需覆盖走道与楼梯间应急照明…" required></textarea>
+            <button class="btn btn-solid" type="submit">提交需求</button>
+            <p class="note" id="formNote">提交后信息仅用于本次选型沟通。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>rkp22024h应急电源</h4>
+        <p>专注消防应急照明与智能疏散指示供电，覆盖集中电源、应急灯具、监控主机与运维服务，为建筑提供可靠的通电应急通道。</p>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <ul>
+          <li><a href="#products">集中电源型主机</a></li>
+          <li><a href="#products">楼层分配电箱</a></li>
+          <li><a href="#products">应急照明灯具</a></li>
+          <li><a href="#products">智能疏散指示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>方案服务</h4>
+        <ul>
+          <li><a href="#solution">商业楼宇方案</a></li>
+          <li><a href="#solution">工业厂房方案</a></li>
+          <li><a href="#faq">选型问答</a></li>
+          <li><a href="#contact">年度巡检</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>技术热线：400-860-2202</li>
+          <li>邮箱：service@rkp22024h-power.com</li>
+          <li>地址：华南与华东双服务中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 rkp22024h应急电源 · 应急照明与智能疏散供电系统</span>
+      <span>关键词：rkp22024h应急电源 · 消防应急照明 · 集中电源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 产品筛选 + 搜索 */
+  var searchInput = document.getElementById('productSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var hint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var keyOk = q === '' || card.dataset.key.toLowerCase().indexOf(q) > -1 || card.innerText.toLowerCase().indexOf(q) > -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '当前显示 ' + visible + ' 款产品';
+    emptyTip.hidden = visible !== 0;
+  }
+
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有帮助' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    showToast(saved ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); } catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ showToast('已分享'); }).catch(function(){ showToast('分享已取消'); });
+    } else {
+      showToast('可复制链接后分享给同事');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  Array.prototype.forEach.call(faqItems, function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('quickForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    note.textContent = '已收到您的需求，技术人员将在 1 个工作日内与您联系。';
+    note.style.color = '#0f5e6e';
+    form.reset();
+    showToast('需求已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+})();
+</script>
+</body>
+</html>
